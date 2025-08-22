@@ -1,0 +1,14 @@
+{
+"welcomeBack": "Welcome Back",
+"signInMessage": "Sign in to continue your culinary journey",
+"changeAppLanguage": "Change App Language",
+"email": "Email",
+"password": "Password",
+"enterYourEmail": "Enter your email",
+"enterYourPassword": "Enter your password",
+"forgotPassword": "Forgot Password?",
+"signIn": "Sign In",
+"rememberMe": "Remember Me",
+"oublierPassword": "Si vous avez oublier votre mot de passe, demande it to the agent administrateur de systeme",
+"privateAccount":"Don’t give credentials to any other person those credentials are internal for the entreprise"
+}

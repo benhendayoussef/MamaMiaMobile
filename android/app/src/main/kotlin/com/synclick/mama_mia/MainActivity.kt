@@ -1,0 +1,5 @@
+package com.synclick.mama_mia
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
